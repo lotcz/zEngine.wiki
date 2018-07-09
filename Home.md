@@ -6,7 +6,7 @@ This will install required packages in Ubuntu Linux:
 
     sudo apt-get install apache2 mysql php7.0 make
 
-If you will need to resize images, also instal **gd**:
+If you will need to resize images, then also install **gd**:
 
     sudo apt-get install php7.0-gd
 
