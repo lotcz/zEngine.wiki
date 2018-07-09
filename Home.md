@@ -15,11 +15,6 @@ If you will need to resize images, also instal **gd**:
     cd /var/www
     git clone --depth 1 -b <version> --single-branch https://github.com/lotcz/zEngine.git zEngine
 
-### Activate sample app
-
-    cd /var/www/zEngine
-    make install
-
 ## Update
 
 Update within same major version:
@@ -33,3 +28,7 @@ Upgrade to newer major version:
 
     cd /var/www/zEngine
     make upgrade <version>
+
+### Try sample app
+
+There is a [sample app](https://github.com/lotcz/zSample) that works as test for zEngine.
