@@ -10,6 +10,10 @@ If you will need to resize images, then also install **gd**:
 
     sudo apt-get install php7.0-gd
 
+Enable **mod_rewrite** in Apache:
+
+    a2enmod rewrite
+
 ### Get source code
 
     cd /var/www
