@@ -19,6 +19,8 @@ Enable **mod_rewrite** in Apache:
     cd /var/www
     git clone --depth 1 -b <version> --single-branch https://github.com/lotcz/zEngine.git zEngine
 
+Now **zEngine** is ready for use. Try [sample app](https://github.com/lotcz/zSample) to see it in action.
+
 ## Update
 
 Update within same major version:
@@ -32,7 +34,3 @@ Upgrade to newer major version:
 
     cd /var/www/zEngine
     make upgrade <version>
-
-### Try sample app
-
-There is a [sample app](https://github.com/lotcz/zSample) that works as test for zEngine.
